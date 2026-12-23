@@ -408,3 +408,9 @@ Actions: none — per protocol, writing failure to shepherd.log and exiting.
 [2026-09-02 08:55:37 UTC] SHEPHERD RUN FAILED: A800 (117.74.66.181:50507) unreachable — SSH connection timed out (sshpass unavailable, paramiko timeout after 15s). No state read, no actions taken.
 [2026-12-21 04:55:07 UTC] SHEPHERD RUN FAILED: A800 (117.74.66.181:50507) unreachable - 'Unable to connect to port 50507'. No state read, no actions taken. Manual check required.
 [2026-12-21T06:55:03Z] SHEPHERD RUN: FAILED — SSH not available in remote cloud execution environment (OpenSSH client not installed; sshpass also unavailable). Cannot connect to A800 (117.74.66.181:50507). No state read, no actions taken. Manual check of A800 required. DONE: actions=none FAILED: ssh_unavailable
+
+[2026-12-23T10:55:46Z] SHEPHERD RUN — FAILED
+  Reason: A800 (117.74.66.181) unreachable on ports 22, 50507, 2222 — all "Connection refused".
+  SSH daemon appears to be down or the host is offline.
+  Actions taken: none (cannot reach remote).
+  Recommended: Check A800 power/network; restart sshd if machine is up.
