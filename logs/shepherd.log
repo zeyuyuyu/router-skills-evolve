@@ -414,3 +414,8 @@ Actions: none — per protocol, writing failure to shepherd.log and exiting.
   SSH daemon appears to be down or the host is offline.
   Actions taken: none (cannot reach remote).
   Recommended: Check A800 power/network; restart sshd if machine is up.
+[2026-12-24 20:55:21 UTC] SHEPHERD RUN - FAILED
+  Reason: A800 (117.74.66.181:50507) unreachable - ConnectionRefusedError.
+  sshpass not installed in remote execution environment; direct SSH also failed.
+  No state read, no actions taken. All decisions deferred.
+  Actions: NONE
