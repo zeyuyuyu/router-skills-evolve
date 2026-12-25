@@ -414,3 +414,4 @@ Actions: none — per protocol, writing failure to shepherd.log and exiting.
   SSH daemon appears to be down or the host is offline.
   Actions taken: none (cannot reach remote).
   Recommended: Check A800 power/network; restart sshd if machine is up.
+[2026-12-25T08:55:11Z] SHEPHERD RUN FAILED: A800 (117.74.66.181:50507) unreachable — ssh and sshpass not installed in this cloud execution environment; no outbound SSH available. No state read, no actions taken. This is a persistent issue (175th consecutive failure since 2026-06-19). The shepherd routine cannot function until A800 is accessible via HTTPS or SSH is enabled in the network policy. DONE: actions=none FAILED: ssh_unavailable
