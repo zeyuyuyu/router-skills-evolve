@@ -98,3 +98,4 @@ STEPS 4+5 (Local fallback, committed to repo):
   pending_queue_update_2026_08_22.py: WRITTEN ✓ (EXP-183 p8 offline router audit; EXP-184 p6 latent-credit GRPO).
   reports/ideas-2026-08-22.md: WRITTEN ✓.
 DONE: actions=PARTIAL (A800 unreachable day 100; 2 experiments written to repo as pending_queue_update_2026_08_22.py; ideas report committed).
+[2026-12-26 18:55:38 UTC] SHEPHERD RUN: A800 unreachable (TCP connection refused on 117.74.66.181:50507). No state read, no actions taken. All steps skipped. Manual check required.
