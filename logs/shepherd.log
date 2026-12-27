@@ -419,3 +419,4 @@ Actions: none — per protocol, writing failure to shepherd.log and exiting.
 [2026-12-26 16:55:12 UTC] shepherd run FAILED: A800 (117.74.66.181:50507) unreachable — connection refused. No actions taken. Routine will retry in 2 hours.
 
 [2026-12-27T00:55:15Z] SHEPHERD RUN — FAILED: A800 unreachable. TCP connection refused on 117.74.66.181:50507. No state read, no actions taken. Recommend checking if the SSH server on A800 is up and the port is open.
+[2026-12-27 18:55:42 UTC] SHEPHERD RUN FAILED: A800 (117.74.66.181:50507) unreachable — connection refused on all ports (22, 50507, 2222, 8022). sshpass+openssh installed, TCP connect attempted, no route established. No state read; no actions taken. DONE: actions=none. FAILED: A800 unreachable.
